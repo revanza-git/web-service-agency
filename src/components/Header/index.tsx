@@ -171,8 +171,17 @@ const Header = () => {
                 >
                   Sign Up
                 </Link>
-                <div>
+                <div className="flex items-center gap-4">
                   <ThemeToggler />
+                  <div className="flex items-center">
+                    <button className="text-dark dark:text-white font-medium text-base hover:opacity-70">
+                      EN
+                    </button>
+                    <span className="mx-2 text-dark dark:text-white">/</span>
+                    <button className="text-dark dark:text-white font-medium text-base hover:opacity-70">
+                      ID
+                    </button>
+                  </div>
                 </div>
               </div>
             </div>

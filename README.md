@@ -1,74 +1,139 @@
-# Startup - Free Next.js Startup Website Template
+# Agency Site - Mission-Critical Technology Partner
 
-Startup is a free, open-source, and premium-quality [**Next.js startup website template**](https://nextjstemplates.com/templates/startup) that comes with everything you need to launch a startup, business, or SaaS website, including all essential sections, components, and pages.
+A professional agency/consultant company-profile website built with Next.js 15 and Tailwind CSS. This site showcases technology services, insights, and career opportunities with a modern, responsive design.
 
-If you're looking for a high-quality and visually appealing, feature-rich Next.js Template for your next startup, SaaS, or business website, this is the perfect choice and starting point for you!
+## Features
 
-### ✨ Key Features
-- Crafted for Startup and SaaS Business
-- Next.js and Tailwind CSS
-- All Essential Business Sections and Pages
-- High-quality and Clean Design
-- Dark and Light Version
-- TypeScript Support
-and Much More ...
+- **Homepage**: Bold hero section with call-to-actions and 6-tile services grid
+- **Services**: Comprehensive service offerings with individual detail pages
+- **Insights**: Technology trends and best practices hub
+- **Careers**: Job listings and company culture information
+- **Contact**: Professional contact form with Formspree integration
+- **Dark/Light Mode**: Theme toggle for better user experience
+- **Language Toggle**: EN/ID language switcher (UI only)
+- **Responsive Design**: Mobile-first approach with Tailwind CSS
 
-### 🙌 Detailed comparison between the Free and Pro versions of Startup
+## Tech Stack
 
-| Feature             | Free | Pro |
-|---------------------|------------|----------|
-| Next.js Landing Page             | ✅ Yes      | ✅ Yes      |
-| All The Integrations - Auth, DB, Payments, Blog and many more ...             | ❌ No      | ✅ Yes |
-| Homepage Variations             | 1      | 2 |
-| Additional SaaS Pages and Components             | ❌ No      | ✅ Yes |
-| Functional Blog with Sanity       | ❌ No      | ✅ Yes |
-| Use with Commercial Projects            | ✅ Yes      | ✅ Yes      |
-| Lifetime Free Updates             | ✅ Yes      | ✅ Yes |
-| Email Support       | ❌ No         | ✅ Yes       |
-| Community Support         | ✅ Yes         | ✅ Yes       |
+- **Framework**: Next.js 15.3.0 (App Router)
+- **Styling**: Tailwind CSS 3.3.5
+- **Language**: TypeScript
+- **Theme**: next-themes for dark mode support
+- **Forms**: Formspree (requires configuration)
 
+## Getting Started
 
-### [🔥 Get Startup Pro](https://nextjstemplates.com/templates/saas-starter-startup)
+### Prerequisites
 
-[![Startup Pro](https://raw.githubusercontent.com/NextJSTemplates/startup-nextjs/main/startup-pro.webp)](https://nextjstemplates.com/templates/saas-starter-startup)
+- Node.js 18+ 
+- pnpm (recommended) or npm/yarn
 
-Startup Pro - Expertly crafted for fully-functional, high-performing SaaS startup websites. Comes with with Authentication, Database, Blog, and all the essential integrations necessary for SaaS business sites.
+### Installation
 
+1. Clone the repository:
+```bash
+git clone [your-repo-url]
+cd web-service-agency
+```
 
-- [🚀 View Free Demo](https://startup.nextjstemplates.com/)
+2. Install dependencies:
+```bash
+pnpm install
+# or npm install
+# or yarn install
+```
 
-- [🚀 View Pro Demo](https://startup-pro.nextjstemplates.com/)
+**Note**: We recommend using pnpm for faster and more efficient dependency management. If pnpm is not installed, you can install it via:
+```bash
+corepack enable
+corepack prepare pnpm@latest --activate
+```
 
-- [📦 Download](https://nextjstemplates.com/templates/startup)
+3. Run the development server:
+```bash
+pnpm dev
+# or npm run dev
+# or yarn dev
+```
 
-- [🔥 Get Pro](https://nextjstemplates.com/templates/saas-starter-startup)
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-- [🔌 Documentation](https://nextjstemplates.com/docs)
+### Configuration
 
-### ⚡ Deploy Now
+#### Contact Form
+The contact form uses Formspree. To enable form submissions:
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FNextJSTemplates%2Fstartup-nextjs)
+1. Sign up at [https://formspree.io](https://formspree.io)
+2. Create a new form
+3. Replace `https://formspree.io/f/yourid` in `src/components/Contact/index.tsx` with your form endpoint
 
-[![Deploy with Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/NextJSTemplates/startup-nextjs)
+## Project Structure
 
+```
+src/
+├── app/                    # Next.js app router pages
+│   ├── services/          # Services pages
+│   ├── insights/          # Insights page
+│   ├── careers/           # Careers page
+│   └── contact/           # Contact page
+├── components/            # React components
+│   ├── Header/           # Navigation header
+│   ├── Hero/             # Homepage hero section
+│   ├── Services/         # Services grid
+│   └── Contact/          # Contact form
+├── lib/                  # Data and utilities
+│   ├── services.ts       # Services data
+│   ├── posts.ts          # Insights posts
+│   └── roles.ts          # Career listings
+└── styles/               # Global styles
+```
 
-### 📄 License
-Startup is 100% free and open-source, feel free to use with your personal and commercial projects.
+## Available Scripts
 
-### 💜 Support
-If you like the template, please star this repository to inspire the team to create more stuff like this and reach more users like you!
+- `pnpm dev` - Start development server
+- `pnpm build` - Build for production
+- `pnpm start` - Start production server
+- `pnpm lint` - Run ESLint
 
-### ✨ Explore and Download - Free [Next.js Templates](https://nextjstemplates.com)
+(You can also use `npm run` or `yarn` instead of `pnpm`)
 
-### Update Log
+## Customization
 
-**10 April 2025**
-- Fix peer deps issue with Next.js 15
-- Upgrade to tailwind v4
-- Refactored blog cards for handling edge cases(text ellipsis on bio, keeping author details at the bottom etc.)
-- Re-wrote blog details page with icons separation, fallback author image and better markup.
-- Fixed duplicate key errors on homepage.
-- Separated icons on theme-switcher button, and refactored scroll-to-top button.
+### Services
+Edit `src/lib/services.ts` to modify service offerings:
+- Add/remove services
+- Update descriptions
+- Change slugs for URLs
 
-**29 Jan 2025**
-- Upgraded to Next.js 15
+### Content
+- Update hero text in `src/components/Hero/index.tsx`
+- Modify insights posts in `src/lib/posts.ts`
+- Update job listings in `src/lib/roles.ts`
+
+### Styling
+- Colors and theme settings in `tailwind.config.js`
+- Global styles in `src/styles/index.css`
+
+## Deployment
+
+The site can be deployed to any platform that supports Next.js:
+
+### Vercel (Recommended)
+```bash
+npx vercel
+```
+
+### Other Platforms
+- Netlify
+- AWS Amplify
+- DigitalOcean App Platform
+- Self-hosted with Node.js
+
+## License
+
+This project is based on the free Startup Next.js template. Please refer to the original license terms.
+
+## Credits
+
+- Original template by [NextJSTemplates](https://nextjstemplates.com)
+- Transformed into agency site format with custom content and structure

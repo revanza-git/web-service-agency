@@ -8,31 +8,42 @@ const Hero = () => {
         className="relative z-10 overflow-hidden bg-white pb-16 pt-[120px] dark:bg-gray-dark md:pb-[120px] md:pt-[150px] xl:pb-[160px] xl:pt-[180px] 2xl:pb-[200px] 2xl:pt-[210px]"
       >
         <div className="container">
-          <div className="-mx-4 flex flex-wrap">
-            <div className="w-full px-4">
-              <div className="mx-auto max-w-[800px] text-center">
-                <h1 className="mb-5 text-3xl font-bold leading-tight text-black dark:text-white sm:text-4xl sm:leading-tight md:text-5xl md:leading-tight">
-                  Free and Open-Source Next.js Template for Startup & SaaS
+          <div className="-mx-4 flex flex-wrap items-center">
+            <div className="w-full px-4 lg:w-1/2">
+              <div className="mx-auto max-w-[600px] lg:mx-0">
+                <h1 className="mb-5 text-4xl font-bold leading-tight text-black dark:text-white sm:text-5xl sm:leading-tight md:text-6xl md:leading-tight">
+                  Mission-Critical Technology Partner
                 </h1>
-                <p className="mb-12 text-base leading-relaxed! text-body-color dark:text-body-color-dark sm:text-lg md:text-xl">
-                  Startup is free Next.js template for startups and SaaS
-                  business websites comes with all the essential pages,
-                  components, and sections you need to launch a complete
-                  business website, built-with Next 13.x and Tailwind CSS.
+                <p className="mb-8 text-base leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg md:text-xl">
+                  We architect and deliver enterprise-grade systems that power your business forward. From concept to deployment, we ensure your technology infrastructure scales with your ambitions.
                 </p>
-                <div className="flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0">
+                <p className="mb-12 text-base leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg">
+                  Trusted by leading organizations to design, build, and operate systems that matter.
+                </p>
+                <div className="flex flex-col items-start space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0">
                   <Link
-                    href="https://nextjstemplates.com/templates/saas-starter-startup"
-                    className="rounded-xs bg-primary px-8 py-4 text-base font-semibold text-white duration-300 ease-in-out hover:bg-primary/80"
+                    href="/contact"
+                    className="rounded-xs bg-primary px-8 py-4 text-base font-semibold text-white duration-300 ease-in-out hover:bg-primary/90"
                   >
-                    🔥 Get Pro
+                    Talk to us
                   </Link>
                   <Link
-                    href="https://github.com/NextJSTemplates/startup-nextjs"
-                    className="inline-block rounded-xs bg-black px-8 py-4 text-base font-semibold text-white duration-300 ease-in-out hover:bg-black/90 dark:bg-white/10 dark:text-white dark:hover:bg-white/5"
+                    href="/insights"
+                    className="inline-block rounded-xs border border-gray-3 px-8 py-4 text-base font-semibold text-body-color duration-300 ease-in-out hover:border-gray-4 hover:bg-gray-1 dark:border-gray-dark dark:text-white dark:hover:border-gray-3 dark:hover:bg-gray-dark"
                   >
-                    Star on GitHub
+                    Read insights
                   </Link>
+                </div>
+              </div>
+            </div>
+            <div className="w-full px-4 lg:w-1/2">
+              <div className="mx-auto max-w-[500px] lg:mr-0">
+                <div className="relative aspect-[4/3] w-full rounded-lg border-4 border-gray-2 bg-gray-1 dark:border-gray-dark dark:bg-gray-dark">
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <p className="text-lg font-medium text-body-color dark:text-body-color-dark">
+                      Visual Placeholder
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
